@@ -1,0 +1,8 @@
+{
+  "name": "STUDY OS ",
+  "description": "Personal academic planner and study tracker for Maharashtra State Board Science students preparing for MHT-CET 2028.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
